@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://pos-app-sg-cpsq.onrender.com/$1"
+    }
+  ]
+}
