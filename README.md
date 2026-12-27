@@ -1,15 +1,39 @@
-# POS App Proxy
+<div align="center">
 
-## What is this project for?
+# 🔀 POS App Proxy
 
-This is a tiny Vercel proxy for the [Dokan POS](https://github.com/I-am-Nibir/POS) app. It forwards every request to the POS backend running on Render, so the shop-facing app can live on a clean Vercel domain while the actual server runs elsewhere.
+**A stable Vercel address that forwards to the Dokan POS backend.**
 
-## Why it's good
+[![Vercel](https://img.shields.io/badge/Vercel-Rewrites-000000?logo=vercel&logoColor=white)](https://vercel.com/) [![License](https://img.shields.io/badge/License-GPL%203.0-blue)](LICENSE)
 
-- **Stable address for shops** — staff bookmark one Vercel URL that never changes, even if the backend host or its URL changes later.
-- **Zero maintenance** — a single `vercel.json` rewrite rule; there is no code to run, patch, or keep alive.
-- **Free to host** — it runs entirely on Vercel's edge rewrites, so it adds no server cost on top of the backend.
+</div>
 
-## How it works
+## Overview
 
-`vercel.json` rewrites all paths (`/(.*)`) to the Dokan POS backend on Render, preserving the path. To point it at a different backend, change the `destination` URL and redeploy.
+A tiny Vercel proxy for Dokan POS. Every request is rewritten to the POS backend on Render, so shops can bookmark one clean address even if the backend host changes later.
+
+## Features
+
+* One rewrite rule and no server code.
+* Stable shop facing address.
+* Free edge hosting on Vercel.
+* Easy backend switch by changing one destination.
+
+## Built With
+
+Vercel rewrites.
+
+## Run Locally
+
+```bash
+vercel deploy
+```
+
+## Notes
+
+* Change the destination in vercel.json to point at another backend.
+* The backend itself lives in the POS repository.
+
+## License
+
+This project is licensed under the GNU General Public License version 3. See [LICENSE](LICENSE) for the full text.
